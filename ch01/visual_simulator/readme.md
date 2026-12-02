@@ -22,10 +22,11 @@ Entorno interactivo desarrollado en **Python** y **Pygame** para visualizar, com
 ---
 
 ## ✨ Características Principales
+R-4 Finder es un entorno interactivo que permite ejecutar algoritmos de búsqueda informada y no informada en un ambiente basado en laberintos por los cuales un agente busca un estado meta a partir de un estado inicial que el usuario puede cambiar a su gusto. Adicionalmente, es posible cambiar el valor del costo de cada acción (transición entre estados), de tal manera que el ambiente cambie y genere nuevas soluciones para el agente. El espacio de estados se representa como un par de coordenadas de un plano en dos dimensiones, lo que significa que cada estado tiene un valor en **x** y en **y**. De esta manera, es posible que se puedan definir heurísticas de tipo Euclideano y Manhattan desde cada estado hasta la meta (más detalle en la sección [Agente](#agente)).
 * **6 Estrategias de Búsqueda:** DFS, BFS, UCS, GBFS (Heurística Euclidiana), GBFS (Heurística Manhattan) y A*.
 * **Dos Escenarios de Prueba:** Un laberinto simple para comprensión básica y un laberinto complejo con puentes, ríos de lava y abismos.
 * **Manipulación del Entorno en Vivo:** Cambio dinámico del nodo inicial y edición personalizada de los costos de transición entre nodos.
-* **Panel de Estadísticas:** Comparativa de nodos expandidos, costo total de la ruta y tiempo de ejecución[cite: 6, 13].
+* **Panel de Estadísticas:** Comparativa de nodos expandidos, costo total de la ruta y tiempo de ejecución.
 
 ---
 
