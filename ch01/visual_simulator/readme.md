@@ -103,10 +103,14 @@ Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cad
   <em>Figura 7: Nodos expandidos (nodos en verde con línea exterior negra) y nodos dentro de la ruta hacia la meta (línea verde transparente).</em>
 </p>
 
+### :monorail: Algoritmos Basados en Heurísticas.
+Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz mostrará a los nodos en formato rectangular, conteniendo dentro de estos el valor calculado mediante el método Euclideano o Manhattan, según el caso. Los rectángulos verdes representan los nodos que no han sido expandidos por el algoritmo, mientras que los rectángulos negros representan los nodos que si lo fueron. De igual manera, la ruta definitiva que seguirá el agente, la cual fue calculada por el algoritmo, se marca con una línea verde transparente. Estos aspectos se muestran en la Figura 8.
 
-* **Dos Escenarios de Prueba:** Un laberinto simple para comprensión básica y un laberinto complejo con puentes, ríos de lava y abismos.
-* **Manipulación del Entorno en Vivo:** Cambio dinámico del nodo inicial y edición personalizada de los costos de transición entre nodos.
-* **Panel de Estadísticas:** Comparativa de nodos expandidos, costo total de la ruta y tiempo de ejecución.
+<p align="center">
+  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_heu.png" />
+  <br>
+  <em>Figura 8: Aspecto para nodos expandidos y no expandidos para algoritmos basados en heurísticas.</em>
+</p>
 
 ---
 
