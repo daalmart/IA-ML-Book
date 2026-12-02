@@ -94,6 +94,16 @@ Inicialmente, estos costos se cargan con valores por defecto, sin embargo, es po
 ### :house: Modificación de Estado Inicial
 Para cualquiera de los algoritmos, es posible cambiar el estado inicial del agente. Para ello, se debe hacer **click izquierdo** en el estado (círculo verde) al que se quiere llevar al agente. Este cambio se puede hacer en cualquier momento, incluso cuando se esté ejecutando un algoritmo.
 
+### :monorail: Señalización de Ruta e Identificación de Nodos Expandidos.
+Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cada caso, se marcan con un círculo negro sin relleno. Estos círculos con línea exterior negra solamente indican cuantos estados tuvo que analizar cada algoritmo antes de encontrar la ruta a la meta, sin que esto signifique que el agente debe pasar por cada uno de ellos para cubrir su ruta desde el estado inicial al estado meta. Los nodos que realmente hacen parte del camino hacia la meta son aquellos intersectados por la línea verde transparente que es seguida por el agente. Estos aspectos se ilustran en la figura 7.
+
+<p align="center">
+  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_ruta.png" />
+  <br>
+  <em>Figura 7: Nodos expandidos (nodos en verde con línea exterior negra) y nodos dentro de la ruta hacia la meta (línea verde transparente).</em>
+</p>
+
+
 * **Dos Escenarios de Prueba:** Un laberinto simple para comprensión básica y un laberinto complejo con puentes, ríos de lava y abismos.
 * **Manipulación del Entorno en Vivo:** Cambio dinámico del nodo inicial y edición personalizada de los costos de transición entre nodos.
 * **Panel de Estadísticas:** Comparativa de nodos expandidos, costo total de la ruta y tiempo de ejecución.
