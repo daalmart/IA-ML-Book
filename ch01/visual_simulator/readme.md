@@ -32,7 +32,7 @@ Los detalles teóricos de los algoritmos se describen en la sección [Fundamento
 Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. 
 
 <p align="center">
-  <img width="400" height="400" alt="Interfaz" src="../resources/figures/interfaz_1.png" />
+  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_1.png" />
   <br>
   <em>Figura 1: Interfaz inicial. Los estados se representan como círculos verdes. El estado meta se representa con una bandera verde.</em>
 </p>
@@ -60,7 +60,7 @@ Mientras el agente se desplaza por el laberinto según la ruta que cada algorimo
 Por otra parte, el usuario podrá ver los resultados de cada ejecución en la interfaz de resultados, a la cual se accede mediante el botón **Ver Resultados**. Esta interfaz luce como se muestra en la Figura 3. En esta se pueden hacer comparaciones entre los algoritmos en términos de tiempos de ejecución, número de nodos expandidos y costo para llegar a la meta.
 
 <p align="center">
-  <img width="400" height="400" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
+  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
   <br>
   <em>Figura 3: Interfaz de resultados.</em>
 </p>
