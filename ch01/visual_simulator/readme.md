@@ -1,5 +1,5 @@
 # 🧭 Simulador de Algoritmos de Búsqueda en IA
-
+<img src="../resources/figures/R4_1.png" width="32" height="32" alt="Robot" />
 Entorno interactivo desarrollado en **Python** y **Pygame** para visualizar, comparar y analizar el comportamiento de algoritmos de búsqueda informada y no informada sobre ambientes representados como laberintos con obstáculos, costos variables y heurísticas Euclideanas y de tipo Manhattan. Este entorno permite abstraer conceptos complejos tales como agente, espacio de estados, set de acciones, rutas óptimas, costo acumulado y número de nodos visitados, los cuales convencionalmente se describen mediante árboles de búsqueda o grafos. A continuación se describen los aspectos relacionados con el uso del simulador, su instalación y los conceptos principales involucrados. Para tener mayor información sobre los aspectos teóricos, puede consultar el libro guía en el siguiente enlace:  <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/ch01.pdf">IA-ML-Book.</a>
 
 ---
