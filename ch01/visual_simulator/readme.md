@@ -29,7 +29,15 @@ R-4 Finder es un entorno interactivo que permite ejecutar algoritmos de búsqued
   
 Los detalles teóricos de los algoritmos se describen en la sección [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos).
 ### Entorno Gráfico
-Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. Los estados del espacio de estados se representan como círculos verdes, siendo el estado meta el que tiene una bandera verde. El primer menú desplegable, denominado **Alg.**, permite seleccionar una de las 7 alternativas de búsqueda siguientes:
+Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. 
+
+<p align="center">
+  <img width="300" height="300" alt="R4_1" src="../resources/figures/interfaz_1.png" />
+  <br>
+  <em>Figura 1: Interfaz inicial. Los estados se representan como círculos verdes. El estado meta se representa con una bandera verde.</em>
+</p>
+
+Los estados del espacio de estados se representan como círculos verdes, siendo el estado meta el que tiene una bandera verde. El primer menú desplegable, denominado **Alg.**, permite seleccionar una de las 7 alternativas de búsqueda siguientes:
 * **DFS**: Depth First Search.
 * **BFS**: Breadth First Search.
 * **UCS**: Uniform Cost Search.
