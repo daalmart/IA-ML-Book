@@ -51,7 +51,7 @@ Una vez el algoritmo sea seleccionado, el simulador calcula la ruta según lo es
 El menú desplegable denominado **Lab.**, permite seleccionar entre dos laberintos. El primero es uno simple como el mostrado en la Figura 1, y el otro es uno complejo como el de la Figura 2. Este último permite que el usuario haga más variaciones en los costos y los estados iniciales, obteniéndo así, mayores diferencias en el comportamiento de los algoritmos en términos de tiempo de ejecución, rutas óptimas, nodos visitados, etc.
 
 <p align="center">
-  <img width="500" height="500" alt="Interfaz" src="../resources/figures/interfaz_2.png" />
+  <img width="500" alt="Interfaz" src="../resources/figures/interfaz_2.png" />
   <br>
   <em>Figura 2: Laberinto complejo. Permite obtener mayores variaciones en las métricas de comparación entre algoritmos.</em>
 </p>
