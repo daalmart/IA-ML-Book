@@ -68,7 +68,7 @@ Por otra parte, el usuario podrá ver los resultados de cada ejecución en la in
 Cada algoritmo mostrado en la primera columna de la Tabla de resultados, tiene un enlace a su información teórica, en donde el usuario puede reforzar conceptos mientras interactúa con el simulador. Así, por ejemplo, si se da click en el enlace del algorimo DFS, se abrirá una ventana como la de la Figura 3.
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_concepts.png" />
+  <img width="500" alt="Interfaz" src="../resources/figures/interfaz_concepts.png" />
   <br>
   <em>Figura 4: Interfaz para acceder a conceptos de cada algoritmo.</em>
 </p>
