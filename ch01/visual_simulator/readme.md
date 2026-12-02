@@ -32,7 +32,7 @@ Los detalles teóricos de los algoritmos se describen en la sección [Fundamento
 Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. 
 
 <p align="center">
-  <img width="300" height="400" alt="Interfaz" src="../resources/figures/interfaz_1.png" />
+  <img width="400" height="400" alt="Interfaz" src="../resources/figures/interfaz_1.png" />
   <br>
   <em>Figura 1: Interfaz inicial. Los estados se representan como círculos verdes. El estado meta se representa con una bandera verde.</em>
 </p>
@@ -51,7 +51,7 @@ Una vez el algoritmo sea seleccionado, el simulador calcula la ruta según lo es
 El menú desplegable denominado **Lab.**, permite seleccionar entre dos laberintos. El primero es uno simple como el mostrado en la Figura 1, y el otro es uno complejo como el de la Figura 2. Este último permite que el usuario haga más variaciones en los costos y los estados iniciales, obteniéndo así, mayores diferencias en el comportamiento de los algoritmos en términos de tiempo de ejecución, rutas óptimas, nodos visitados, etc.
 
 <p align="center">
-  <img width="300" height="400" alt="Interfaz" src="../resources/figures/interfaz_2.png" />
+  <img width="500" height="500" alt="Interfaz" src="../resources/figures/interfaz_2.png" />
   <br>
   <em>Figura 2: Laberinto complejo. Permite obtener mayores variaciones en las métricas de comparación entre algoritmos.</em>
 </p>
@@ -60,7 +60,7 @@ Mientras el agente se desplaza por el laberinto según la ruta que cada algorimo
 Por otra parte, el usuario podrá ver los resultados de cada ejecución en la interfaz de resultados, a la cual se accede mediante el botón **Ver Resultados**. Esta interfaz luce como se muestra en la Figura 3. En esta se pueden hacer comparaciones entre los algoritmos en términos de tiempos de ejecución, número de nodos expandidos y costo para llegar a la meta.
 
 <p align="center">
-  <img width="300" height="400" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
+  <img width="400" height="400" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
   <br>
   <em>Figura 3: Interfaz de resultados.</em>
 </p>
