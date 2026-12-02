@@ -78,7 +78,7 @@ Cada algoritmo mostrado en la primera columna de la Tabla de resultados, tiene u
 Cuando se seleccionan algoritmos basados en costos, tales como UCS y A*, en la interfaz aparecerán encerrados dentro de estrellas de color amarillo, los valores de las transiciones entre estados (valores de las acciones), tal como se muestra en la Figura 5. 
 
 <p align="center">
-  <img width="500" alt="Interfaz" src="../resources/figures/interfaz_costos_1.png" />
+  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_costos_1.png" />
   <br>
   <em>Figura 5: Ambiente con costos entre estados.</em>
 </p>
@@ -86,7 +86,7 @@ Cuando se seleccionan algoritmos basados en costos, tales como UCS y A*, en la i
 Inicialmente, estos costos se cargan con valores por defecto, sin embargo, es posible cambiarlos haciéndo **click derecho** sobre el valor contenido dentro de la estrella cuyo costo se desea modificar (ver Figura 6). Es importante tener en cuenta que estos valores deben ser mayores que cero, tal como se establece en la teoría que rige a estos algoritmos. Una vez puesto en el nuevo valor en el campo de texto emergente y aceptado el cambio, el costo se modificará dentro del ambiente del agente. Estos cambios en los costos permiten que el usuario pueda analizar la forma en la que actúan los algoritmos ante variaciones del ambiente, identificándo variaciones en el número de nodos expandidos, tiempos de ejecución, costos, etc.
 
 <p align="center">
-  <img width="500" alt="Interfaz" src="../resources/figures/interfaz_costos_2.png" />
+  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_costos_2.png" />
   <br>
   <em>Figura 6: Interfaz para cambio de valores de costos de las acciones.</em>
 </p>
