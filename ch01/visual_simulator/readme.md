@@ -28,7 +28,7 @@ R-4 Finder es un entorno interactivo que permite ejecutar algoritmos de búsqued
 * **Búsqueda informada:** GBFS (Heurística Euclidiana), GBFS (Heurística Manhattan), A*(Heurística Euclidiana) y A*(Heurística Manhattan).
   
 Los detalles teóricos de los algoritmos se describen en la sección [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos).
-### Entorno Gráfico
+### :computer: Entorno Gráfico
 Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. 
 
 <p align="center">
