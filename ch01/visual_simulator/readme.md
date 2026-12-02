@@ -48,6 +48,24 @@ Los estados del espacio de estados se representan como círculos verdes, siendo 
 
 Una vez el algoritmo sea seleccionado, el simulador calcula la ruta según lo establece la teoría de cada caso (ver sección [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos)) y procede a mostrar el camino a seguir por el agente hasta la meta. La ejecución termina cuando el agente (R4) llega a la meta, pero se puede interrumpir en cualquier momento si se desea ejecutar otro algoritmo del listado.
 
+El menú desplegable denominado **Lab.**, permite seleccionar entre dos laberintos. El primero es uno simple como el mostrado en la Figura 1, y el otro es uno complejo como el de la Figura 2. Este último permite que el usuario haga más variaciones en los costos y los estados iniciales, obteniéndo así, mayores diferencias en el comportamiento de los algoritmos en términos de tiempo de ejecución, rutas óptimas, nodos visitados, etc.
+
+<p align="center">
+  <img width="300" height="400" alt="Interfaz" src="../resources/figures/interfaz_2.png" />
+  <br>
+  <em>Figura 2: Laberinto complejo. Permite obtener mayores variaciones en las métricas de comparación entre algoritmos.</em>
+</p>
+
+Mientras el agente se desplaza por el laberinto según la ruta que cada algorimo planea, es posible cambiar la velocidad de movimiento con el botón denominado **Vel.**. 
+Por otra parte, el usuario podrá ver los resultados de cada ejecución en la interfaz de resultados, a la cual se accede mediante el botón **Ver Resultados**. Esta interfaz luce como se muestra en la Figura 3. En esta se pueden hacer comparaciones entre los algoritmos en términos de tiempos de ejecución, número de nodos expandidos y costo para llegar a la meta.
+
+<p align="center">
+  <img width="300" height="400" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
+  <br>
+  <em>Figura 3: Interfaz de resultados.</em>
+</p>
+
+
 
 * **Dos Escenarios de Prueba:** Un laberinto simple para comprensión básica y un laberinto complejo con puentes, ríos de lava y abismos.
 * **Manipulación del Entorno en Vivo:** Cambio dinámico del nodo inicial y edición personalizada de los costos de transición entre nodos.
