@@ -61,7 +61,7 @@ Mientras el agente se desplaza por el laberinto según la ruta que cada algorimo
 Por otra parte, el usuario podrá ver los resultados de cada ejecución en la interfaz de resultados, a la cual se accede mediante el botón **Ver Resultados**. Esta interfaz luce como se muestra en la Figura 3. En esta se pueden hacer comparaciones entre los algoritmos en términos de tiempos de ejecución, número de nodos expandidos y costo para llegar a la meta.
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
+  <img width="380" alt="Interfaz" src="../resources/figures/interfaz_res.png" />
   <br>
   <em>Figura 3: Interfaz de resultados.</em>
 </p>
@@ -78,7 +78,7 @@ Cada algoritmo mostrado en la primera columna de la Tabla de resultados, tiene u
 Cuando se seleccionan algoritmos basados en costos, tales como UCS y A*, en la interfaz aparecerán encerrados dentro de estrellas de color amarillo, los valores de las transiciones entre estados (valores de las acciones), tal como se muestra en la Figura 5. 
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_costos_1.png" />
+  <img width="380" alt="Interfaz" src="../resources/figures/interfaz_costos_1.png" />
   <br>
   <em>Figura 5: Ambiente con costos entre estados.</em>
 </p>
@@ -86,7 +86,7 @@ Cuando se seleccionan algoritmos basados en costos, tales como UCS y A*, en la i
 Inicialmente, estos costos se cargan con valores por defecto, sin embargo, es posible cambiarlos haciéndo **click derecho** sobre el valor contenido dentro de la estrella cuyo costo se desea modificar (ver Figura 6). Es importante tener en cuenta que estos valores deben ser mayores que cero, tal como se establece en la teoría que rige a estos algoritmos. Una vez puesto en el nuevo valor en el campo de texto emergente y aceptado el cambio, el costo se modificará dentro del ambiente del agente. Estos cambios en los costos permiten que el usuario pueda analizar la forma en la que actúan los algoritmos ante variaciones del ambiente, identificándo variaciones en el número de nodos expandidos, tiempos de ejecución, costos, etc.
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_costos_2.png" />
+  <img width="380" alt="Interfaz" src="../resources/figures/interfaz_costos_2.png" />
   <br>
   <em>Figura 6: Interfaz para cambio de valores de costos de las acciones.</em>
 </p>
@@ -98,7 +98,7 @@ Para cualquiera de los algoritmos, es posible cambiar el estado inicial del agen
 Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cada caso, se marcan con un círculo negro sin relleno. Estos círculos con línea exterior negra solamente indican cuantos estados tuvo que analizar cada algoritmo antes de encontrar la ruta a la meta, sin que esto signifique que el agente debe pasar por cada uno de ellos para cubrir su ruta desde el estado inicial al estado meta. Los nodos que realmente hacen parte del camino hacia la meta son aquellos intersectados por la línea verde transparente que es seguida por el agente. Estos aspectos se ilustran en la figura 7.
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_ruta.png" />
+  <img width="380" alt="Interfaz" src="../resources/figures/interfaz_ruta.png" />
   <br>
   <em>Figura 7: Nodos expandidos (nodos en verde con línea exterior negra) y nodos dentro de la ruta hacia la meta (línea verde transparente).</em>
 </p>
@@ -107,7 +107,7 @@ Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cad
 Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz mostrará a los nodos en formato rectangular, conteniendo dentro de estos el valor calculado mediante el método Euclideano o Manhattan, según el caso. Los rectángulos verdes representan los nodos que no han sido expandidos por el algoritmo, mientras que los rectángulos negros representan los nodos que si lo fueron. De igual manera, la ruta definitiva que seguirá el agente, la cual fue calculada por el algoritmo, se marca con una línea verde transparente. Estos aspectos se muestran en la Figura 8.
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_heu.png" />
+  <img width="380" alt="Interfaz" src="../resources/figures/interfaz_heu.png" />
   <br>
   <em>Figura 8: Aspecto para nodos expandidos y no expandidos para algoritmos basados en heurísticas.</em>
 </p>
