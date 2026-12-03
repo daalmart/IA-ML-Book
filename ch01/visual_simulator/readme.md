@@ -66,7 +66,7 @@ Por otra parte, el usuario podrá ver los resultados de cada ejecución en la in
   <em>Figura 3: Interfaz de resultados.</em>
 </p>
 
-Cada algoritmo mostrado en la primera columna de la Tabla de resultados, tiene un enlace a su información teórica, en donde el usuario puede reforzar conceptos mientras interactúa con el simulador. Así, por ejemplo, si se da click en el enlace del algorimo DFS, se abrirá una ventana como la de la Figura 3.
+Cada algoritmo mostrado en la primera columna de la Tabla de resultados, tiene un enlace a su información teórica, en donde el usuario puede reforzar conceptos mientras interactúa con el simulador. Así, por ejemplo, si se da click en el enlace del algorimo DFS, se abrirá una ventana como la de la Figura 4.
 
 <p align="center">
   <img width="500" alt="Interfaz" src="../resources/figures/interfaz_concepts.png" />
@@ -83,7 +83,7 @@ Cuando se seleccionan algoritmos basados en costos, tales como UCS y A*, en la i
   <em>Figura 5: Ambiente con costos entre estados.</em>
 </p>
 
-Inicialmente, estos costos se cargan con valores por defecto, sin embargo, es posible cambiarlos haciéndo **click derecho** sobre el valor contenido dentro de la estrella cuyo costo se desea modificar (ver Figura 6). Es importante tener en cuenta que estos valores deben ser mayores que cero, tal como se establece en la teoría que rige a estos algoritmos. Una vez puesto en el nuevo valor en el campo de texto emergente y aceptado el cambio, el costo se modificará dentro del ambiente del agente. Estos cambios en los costos permiten que el usuario pueda analizar la forma en la que actúan los algoritmos ante variaciones del ambiente, identificándo variaciones en el número de nodos expandidos, tiempos de ejecución, costos, etc.
+Inicialmente, estos costos se cargan con valores por defecto, sin embargo, es posible cambiarlos haciéndo **click derecho** sobre el valor contenido dentro de la estrella cuyo costo se desea modificar (ver Figura 6). Es importante tener en cuenta que estos valores deben ser mayores que cero, tal como se establece en la teoría que rige a estos algoritmos. Una vez puesto en el nuevo valor en el campo de texto emergente y aceptado el cambio, el costo se modificará dentro del ambiente del agente. Estos cambios en los costos permiten que el usuario pueda analizar la forma en la que actúan los algoritmos ante transformaciones del ambiente, identificándo variaciones en el número de nodos expandidos, tiempos de ejecución, costos, etc.
 
 <p align="center">
   <img width="380" alt="Interfaz" src="../resources/figures/interfaz_costos_2.png" />
@@ -92,7 +92,7 @@ Inicialmente, estos costos se cargan con valores por defecto, sin embargo, es po
 </p>
 
 ### :house: Modificación de Estado Inicial
-Para cualquiera de los algoritmos, es posible cambiar el estado inicial del agente. Para ello, se debe hacer **click izquierdo** en el estado (círculo verde) al que se quiere llevar al agente. Este cambio se puede hacer en cualquier momento, incluso cuando se esté ejecutando un algoritmo.
+Para cualquiera de los algoritmos, es posible cambiar el estado inicial del agente. Para ello, se debe hacer **click izquierdo** en el estado (círculo verde) al que se quiere llevar al agente. Este cambio se puede hacer en cualquier momento, incluso cuando se esté ejecutando un algoritmo. Tal como ocurre para los cambios en los costos, los cambios de nodo inicial permiten transformar el ambiente del agente y así encontrar variaciones interesantes en las métricas de los algoritmos, tales como nodos expandidos, tiempos de ejecución, etc.
 
 ### :monorail: Señalización de Ruta e Identificación de Nodos Expandidos.
 Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cada caso, se marcan con un círculo negro sin relleno. Estos círculos con línea exterior negra solamente indican cuantos estados tuvo que analizar cada algoritmo antes de encontrar la ruta a la meta, sin que esto signifique que el agente debe pasar por cada uno de ellos para cubrir su ruta desde el estado inicial al estado meta. Los nodos que realmente hacen parte del camino hacia la meta son aquellos intersectados por la línea verde transparente que es seguida por el agente. Estos aspectos se ilustran en la figura 7.
@@ -103,7 +103,7 @@ Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cad
   <em>Figura 7: Nodos expandidos (nodos en verde con línea exterior negra) y nodos dentro de la ruta hacia la meta (línea verde transparente).</em>
 </p>
 
-### :monorail: Algoritmos Basados en Heurísticas.
+### :trumpet: Algoritmos Basados en Heurísticas.
 Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz mostrará a los nodos en formato rectangular, conteniendo dentro de estos el valor calculado mediante el método Euclideano o Manhattan, según el caso. Los rectángulos verdes representan los nodos que no han sido expandidos por el algoritmo, mientras que los rectángulos negros representan los nodos que si lo fueron. De igual manera, la ruta definitiva que seguirá el agente, la cual fue calculada por el algoritmo, se marca con una línea verde transparente. Estos aspectos se muestran en la Figura 8 para el caso específico de A*. El caso de GBFS es similar, exceptuando los valores de costos.
 
 <p align="center">
