@@ -104,7 +104,7 @@ Una vez se selecciona un algoritmo, los estados que se expanden (visitan) en cad
 </p>
 
 ### :monorail: Algoritmos Basados en Heurísticas.
-Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz mostrará a los nodos en formato rectangular, conteniendo dentro de estos el valor calculado mediante el método Euclideano o Manhattan, según el caso. Los rectángulos verdes representan los nodos que no han sido expandidos por el algoritmo, mientras que los rectángulos negros representan los nodos que si lo fueron. De igual manera, la ruta definitiva que seguirá el agente, la cual fue calculada por el algoritmo, se marca con una línea verde transparente. Estos aspectos se muestran en la Figura 8.
+Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz mostrará a los nodos en formato rectangular, conteniendo dentro de estos el valor calculado mediante el método Euclideano o Manhattan, según el caso. Los rectángulos verdes representan los nodos que no han sido expandidos por el algoritmo, mientras que los rectángulos negros representan los nodos que si lo fueron. De igual manera, la ruta definitiva que seguirá el agente, la cual fue calculada por el algoritmo, se marca con una línea verde transparente. Estos aspectos se muestran en la Figura 8 para el caso específico de A*. El caso de GBFS es similar, excepto que no muestra valores de costos.
 
 <p align="center">
   <img width="380" alt="Interfaz" src="../resources/figures/interfaz_heu.png" />
