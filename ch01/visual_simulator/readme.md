@@ -5,7 +5,7 @@ Entorno interactivo desarrollado en **Python** y **Pygame** para visualizar, com
 ---
 
 ## 📑 Tabla de Contenidos
-1. [Características Principales](#-características-principales)
+1. [Manual de Usuario](#manual-de-usuario)
 2. [Instalación y Ejecución](#-instalación-y-ejecución)
 3. [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos)
    - [Agente](#agente)
@@ -21,7 +21,7 @@ Entorno interactivo desarrollado en **Python** y **Pygame** para visualizar, com
 
 ---
 
-## ✨ Características Principales
+## ✨ Manual de Usuario
 
 R-4 Finder es un entorno interactivo que permite ejecutar algoritmos de búsqueda informada y no informada en un ambiente basado en laberintos por los cuales un agente busca un estado meta a partir de un estado inicial que el usuario puede cambiar a su gusto. Adicionalmente, es posible cambiar el valor del costo de cada acción (transición entre estados), de tal manera que el ambiente cambie y genere nuevas soluciones para el agente. El espacio de estados se representa como un sistema de coordenadas de un plano en dos dimensiones, lo que significa que cada estado tiene un valor en **x** y en **y**. De esta manera, es posible que se puedan definir heurísticas de tipo Euclideano y Manhattan desde cada estado hasta la meta (más detalle en la sección [Agente](#agente)). Los algoritmos disponibles en R-4 Finder son los siguientes:
 * **Búsqueda no informada:** DFS, BFS, UCS.
