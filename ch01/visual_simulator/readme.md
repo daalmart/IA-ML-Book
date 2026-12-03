@@ -33,7 +33,7 @@ Los detalles teóricos de los algoritmos se describen en la sección [Fundamento
 Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. 
 
 <p align="center">
-  <img width="400" alt="Interfaz" src="../resources/figures/interfaz_1.png" />
+  <img width="300" alt="Interfaz" src="../resources/figures/interfaz_1.png" />
   <br>
   <em>Figura 1: Interfaz inicial. Los estados se representan como círculos verdes. El estado meta se representa con una bandera verde.</em>
 </p>
