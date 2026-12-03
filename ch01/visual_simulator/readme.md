@@ -5,7 +5,7 @@ Entorno interactivo desarrollado en **Python** y **Pygame** para visualizar, com
 ---
 
 ## 📑 Tabla de Contenidos
-1. [Manual de Usuario](#manual-de-usuario)
+1. [Manual de Usuario](#-manual-de-usuario)
 2. [Instalación y Ejecución](#-instalación-y-ejecución)
 3. [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos)
    - [Agente](#agente)
