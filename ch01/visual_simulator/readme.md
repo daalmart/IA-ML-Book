@@ -126,6 +126,22 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    cd tu-repositorio
 
 ---
+
+## :mag_right: Justificación
+Los algoritmos de búsqueda son uno de los elementos básicos de la inteligencia artificial, y se han utilizado en múltiples aplicaciones muy comunes, tales como navegación (Google Maps y Waze), sistemas de logística de transporte [1][2], robótica y vehículos autónomos [3],[4], enrutamiento de paquetes en redes de telecomunicaciones[5], entre otras. El aprendizaje de estos algoritmos se ha enfocado convencionalmente a la comprensión de la estructura de las pilas y colas que se emplean en cada caso, así como también en la representación algorítmica de cada uno de ellos. Por otra parte, el estudio de conceptos importantes como el espacio de estados, el set de acciones, los costos y las heurísticas, se han representado a través de grafos o aŕboles de búsqueda, complicando la comprensión de la teoría de cada algoritmo, especialmente en estudiantes con poca formación en informática. En ese sentido, este simulador busca mojorar la comprensión de cada concepto, permitiendo que, desde un entorno gráfico e interactivo, el estudiante pueda abstraer elementos tales como el de agente por medio de un vehículo autónomo, el concepto de espacio de estados representado por ubicaciones en un espacio en 2D, el set de acciones por medio de las posibilidades de movimiento en cada ubicación o estado y el de ambiente, representado por múltiples laberintos con abismos, ríos de lava y puentes que generan cambios en los costos de las acciones. 
+
+---
+## Referencias
+[1] S. J. Russell y P. Norvig, Artificial Intelligence: A Modern Approach, 4.ª ed. Hoboken, NJ, EE. UU.: Pearson, 2020.
+
+[2] P. E. Hart, N. J. Nilsson, y B. Raphael, "A Formal Basis for the Heuristic Determination of Minimum Cost Paths," IEEE Transactions on Systems Science and Cybernetics, vol. 4, n.º 2, pp. 100–107, jul. 1968, doi: 10.1109/TSSC.1968.300136.
+
+[3] S. M. LaValle, Planning Algorithms. Cambridge, Reino Unido: Cambridge University Press, 2006.
+
+[4] A. Stentz, "Optimal and Efficient Path Planning for Partially-Known Environments," en Proceedings of the 1994 IEEE International Conference on Robotics and Automation (ICRA), San Diego, CA, EE. UU., 1994, pp. 3310–3317, doi: 10.1109/ROBOT.1994.351061.
+
+[5] J. F. Kurose y K. W. Ross, Computer Networking: A Top-Down Approach, 8.ª ed. Hoboken, NJ, EE. UU.: Pearson, 2021.
+
 ## 🧠 Fundamentos Teóricos de los Algoritmos
 Los algoritmos de búsqueda son pilares fundamentales de la inteligencia artificial y han sido ampliamente utilizados para resolver problemas en los que a partir de un estado inicial se requiere llegar a un estado meta. Dentro de las aplicaciones de estos algoritmos se pueden encontrar soluciones para planificación de rutas y navegación geográfica (Google Maps), navegación en vehículos autónomos, pathfinding en video juegos, optimización de rutas en cadenas de suministro y enrutamiento de paquetes en redes de comunicaciones, entre muchas otras más. A continuación se describen los principales conceptos relacionados con los algoritmos de búsqueda informada y no informada, con el fin de dar soporte al simulador desarrollado. Para obtener información más detallada, se puede dirigir al libro del curso de introducción a la inteligencia artificial, disponible en: <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/ch01.pdf">Capítulo 1.</a>
 
