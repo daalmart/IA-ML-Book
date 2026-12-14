@@ -343,8 +343,16 @@ cir, la que va por A,C, G con costo de 6.
 <p align="center"><em>Tabla 3: Comportamiento de la cola de prioridad para el grafo de la Figura 7.</em></p>
 </div>
 
+## 📈 Guía de Laboratorio: Experimentos Sugeridos
 
-## Referencias
+### Ejercicio 1. Comparación DFS-BFS. 
+Para el laberinto simple, ubique al agente en la posición más alejada de la meta, es decir, en la parte inferior izquierda (posición por defecto). Compare el número de nodos explorados y la ruta seguida por el agente entre los algoritmos DFS y BFS. Teniendo en cuenta que BFS realiza una búsqueda hacia lo ancho del árbol de búsqueda, explique por qué el número de nodos expandidos en BFS es menor que en el caso de DFS. 
+### Ejercicio 2. Comparación BFS-UCS.
+Para cualquiera de los dos laberintos, demuestre que BFS es un caso especial de UCS en el cual los costos de las acciones son iguales.
+### Ejercicio 3. 
+
+## 📘 Referencias
+
 [1] S. J. Russell y P. Norvig, Artificial Intelligence: A Modern Approach, 4.ª ed. Hoboken, NJ, EE. UU.: Pearson, 2020.
 
 [2] P. E. Hart, N. J. Nilsson, y B. Raphael, "A Formal Basis for the Heuristic Determination of Minimum Cost Paths," IEEE Transactions on Systems Science and Cybernetics, vol. 4, n.º 2, pp. 100–107, jul. 1968, doi: 10.1109/TSSC.1968.300136.
