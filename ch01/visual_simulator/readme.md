@@ -347,9 +347,11 @@ cir, la que va por A,C, G con costo de 6.
 
 ### Ejercicio 1. Comparación DFS-BFS. 
 Para el laberinto simple, ubique al agente en la posición más alejada de la meta, es decir, en la parte inferior izquierda (posición por defecto). Compare el número de nodos explorados y la ruta seguida por el agente entre los algoritmos DFS y BFS. Teniendo en cuenta que BFS realiza una búsqueda hacia lo ancho del árbol de búsqueda, explique por qué el número de nodos expandidos en BFS es menor que en el caso de DFS. 
-### Ejercicio 2. Comparación BFS-UCS.
+### Ejercicio 2. Comparación DFS-BFS. 
+Repita el caso anterior acercándo cada vez más el agente a la meta. ¿Por qué DFS sigue explorando más nodos que BFS?. 
+### Ejercicio 3. Comparación BFS-UCS.
 Para cualquiera de los dos laberintos, demuestre que BFS es un caso especial de UCS en el cual los costos de las acciones son iguales.
-### Ejercicio 3. 
+### Ejercicio 4. 
 
 ## 📘 Referencias
 
