@@ -359,7 +359,7 @@ En el laberinto complejo, modifique con clic derecho el costo de todos (o alguno
 Usando cualquier laberinto, y partiendo de la posición por defecto, contraste el costo total de la ruta obtenida y la cantidad de nodos expandidos (coloreados con contorno negro) para los casos UCS y A*. Explique cómo la función de evaluación $f(n) = g(n) + h(n)$ permite a A* encontrar la misma ruta óptima que UCS explorando una porción significativamente menor del espacio de estados. Explique también, por qué hay diferencias en el número de nodos expandidos en los casos de A* con heurística Euclideana y Manhattan.
 ### Ejercicio 6. Optimalidad vs. Rapidez (A* vs GBFS).
 En el laberinto complejo, incremente con clic derecho los costos de los nodos ubicados en la ruta más directa hacia la meta y ejecute GBFS (con cualquiera de sus dos heurísticas) frente a A*. Observe en la tabla de resultados el costo total de ambos recorridos. Teniendo en cuenta que GBFS evalúa únicamente $f(n) = h(n)$ e ignora el costo acumulado $g(n)$, explique por qué GBFS cae en una solución subóptima mientras que A* logra evitarla.
-### Ejercicio 7. Heurística no Admisible.
+### Ejercicio 7. Admisibilidad y Consistencia.
 Para cualquiera de los dos laberintos, identifique la ruta óptima seleccionada por A*. Demuestre que, dados los valores de heurística, siempre se cumplirán los principios de admisibilidad y consistencia sin importar los cambios en los valores de costo que se hagan. ¿Qué cambio sugiere para lograr una heurística no admisible?. ¿Qué cambio sugiere para lograr una heurística no consistente?
 
 ## 📘 Referencias
