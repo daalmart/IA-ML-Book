@@ -343,6 +343,8 @@ cir, la que va por A,C, G con costo de 6.
 <p align="center"><em>Tabla 3: Comportamiento de la cola de prioridad para el grafo de la Figura 7.</em></p>
 </div>
 
+La implementación computacional de A* usada en nuestro simulador, está disponible en el siguiente enlace: <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/informed_search/astar.ipynb">A*.</a> En el enlace también encontrará ejemplos de uso para resolver problemas planteados como árboles de búsqueda.
+
 ## 📈 Guía de Laboratorio: Experimentos Sugeridos
 
 ### Ejercicio 1. Comparación DFS-BFS. 
@@ -366,9 +368,3 @@ Para cualquiera de los dos laberintos, demuestre que BFS es un caso especial de 
 [5] J. F. Kurose y K. W. Ross, Computer Networking: A Top-Down Approach, 8.ª ed. Hoboken, NJ, EE. UU.: Pearson, 2021.
 
 [6] University of California, Berkeley, "CS 188 Fall 2026: Introduction to Artificial Intelligence," EECS Instructional Servers, Fall 2026. [Online]. Available: https://inst.eecs.berkeley.edu/~cs188/fa26/. [Accessed: Dec. 13, 2026].
-
-
-
-La implementación computacional de A* usada en nuestro simulador, está disponible en el siguiente enlace: <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/informed_search/astar.ipynb">A*.</a> En el enlace también encontrará ejemplos de uso para resolver problemas planteados como árboles de búsqueda.
-
-
