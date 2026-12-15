@@ -18,8 +18,8 @@
    - 4.4. [Búsqueda Informada](#44-búsqueda-informada)
      - 4.4.1. [Greedy Best First Search](#441-greedy-best-first-search)
      - 4.4.2. [A*](#442-a)
-6. [Guía de Laboratorio: Experimentos Sugeridos](#-5-guía-de-laboratorio-experimentos-sugeridos)
-   [Referencias](#-referencias)
+5. [Guía de Laboratorio: Experimentos Sugeridos](#-5-guía-de-laboratorio-experimentos-sugeridos)
+6. [Referencias](#-referencias)
 
 ---
 ## ✨ 1. Manual de Usuario
