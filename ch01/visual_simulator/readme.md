@@ -10,6 +10,7 @@
 3. [Justificación](#-3-justificación)
 4. [Fundamentos Teóricos de los Algoritmos](#-4-fundamentos-teóricos-de-los-algoritmos)
    4.1. [Agente](#41-agente)
+   
    4.2. [Árbol de Búsqueda](#42-árbol-de-búsqueda)
    4.3. [Búsqueda no Informada](#43-búsqueda-no-informada)
      4.3.1. [Depth First Search](#431-depth-first-search) 
@@ -18,7 +19,7 @@
    4.4. [Búsqueda Informada](#44-búsqueda-informada)
      4.4.1. [Greedy Best First Search](#441-greedy-best-first-search)
      4.4.2. [A*](#442-a)
-5. [Guía de Laboratorio: Experimentos Sugeridos](#-5-guía-de-laboratorio-experimentos-sugeridos)
+6. [Guía de Laboratorio: Experimentos Sugeridos](#-5-guía-de-laboratorio-experimentos-sugeridos)
    [Referencias](#-referencias)
 
 ---
