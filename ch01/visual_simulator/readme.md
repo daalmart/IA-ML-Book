@@ -24,11 +24,11 @@
 ---
 ## ✨ 1. Manual de Usuario
 
-**R-4 Finder** es un entorno interactivo que permite ejecutar algoritmos de búsqueda informada y no informada en un ambiente basado en laberintos por los cuales un agente busca un estado meta a partir de un estado inicial que el usuario puede cambiar a su gusto. Adicionalmente, es posible cambiar el valor del costo de cada acción (transición entre estados), de tal manera que el ambiente varíe y genere nuevas soluciones para el agente. El espacio de estados se representa como un sistema de coordenadas en dos dimensiones, lo que significa que cada estado tiene un valor en **x** y en **y**. De esta manera, es posible que se puedan definir heurísticas de tipo Euclideano y Manhattan desde cada estado hasta la meta (más detalle en la sección [Agente](#agente)). Los algoritmos disponibles en R-4 Finder son los siguientes:
+**R-4 Finder** es un entorno interactivo que permite ejecutar algoritmos de búsqueda informada y no informada en un ambiente basado en laberintos por los cuales un agente busca un estado meta a partir de un estado inicial que el usuario puede cambiar a su gusto. Adicionalmente, es posible cambiar el valor del costo de cada acción (transición entre estados), de tal manera que el ambiente varíe y genere nuevas soluciones para el agente. El espacio de estados se representa como un sistema de coordenadas en dos dimensiones, lo que significa que cada estado tiene un valor en **x** y en **y**. De esta manera, es posible que se puedan definir heurísticas de tipo Euclideano y Manhattan desde cada estado hasta la meta (más detalle en la sección [Agente](#41-agente)). Los algoritmos disponibles en R-4 Finder son los siguientes:
 * **Búsqueda no informada:** DFS, BFS, UCS.
 * **Búsqueda informada:** GBFS (Heurística Euclidiana), GBFS (Heurística Manhattan), A*(Heurística Euclidiana) y A*(Heurística Manhattan).
   
-Los detalles teóricos de los algoritmos se describen en la sección [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos).
+Los detalles teóricos de los algoritmos se describen en la sección [Fundamentos Teóricos de los Algoritmos](#-4-fundamentos-teóricos-de-los-algoritmos).
 
 ### :computer: 1.1. Entorno Gráfico
 Cuando el simulador se inicia, aparecerá la interfaz mostrada en la Figura 1. 
@@ -48,7 +48,7 @@ Los estados del espacio de estados se representan como círculos verdes, siendo 
 * **A-star-EU**: A-star con con heurística Ecuclideana.
 * **A-star-MH**: A-star con con heurística Manhattan.
 
-Una vez el algoritmo sea seleccionado, el simulador calcula la ruta según lo establece la teoría de cada caso (ver sección [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos)) y procede a mostrar el camino a seguir por el agente hasta la meta. La ejecución termina cuando el agente (R4) llega a la meta, pero se puede interrumpir en cualquier momento si se desea ejecutar otro algoritmo del listado.
+Una vez el algoritmo sea seleccionado, el simulador calcula la ruta según lo establece la teoría de cada caso (ver sección [Fundamentos Teóricos de los Algoritmos](#-4-fundamentos-teóricos-de-los-algoritmos)) y procede a mostrar el camino a seguir por el agente hasta la meta. La ejecución termina cuando el agente (R4) llega a la meta, pero se puede interrumpir en cualquier momento si se desea ejecutar otro algoritmo del listado.
 
 El menú desplegable denominado **Lab.**, permite seleccionar entre dos laberintos. El primero es uno simple como el mostrado en la Figura 1, y el otro es uno complejo como el de la Figura 2. Este último permite que el usuario haga más variaciones en los costos y los estados iniciales, obteniéndo así, mayores diferencias en el comportamiento de los algoritmos en términos de tiempo de ejecución, rutas óptimas, nodos visitados, etc.
 
