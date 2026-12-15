@@ -9,7 +9,7 @@
 2. [Instalación y Ejecución](#-2-instalación-y-ejecución)
 3. [Justificación](#-3-justificación)
 4. [Fundamentos Teóricos de los Algoritmos](#-4-fundamentos-teóricos-de-los-algoritmos)
-   - [Agente](#-41-agente)
+   - [Agente](#41-agente)
    - [Árbol de Búsqueda](#-42-árbol-de-búsqueda)
    - [Búsqueda no Informada](#-43-búsqueda-no-informada)
      - [Depth First Search](#-431-depth-first-search) 
