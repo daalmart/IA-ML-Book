@@ -6,10 +6,10 @@
 
 ## 📑 Tabla de Contenidos
 1. [Manual de Usuario](#-1-manual-de-usuario)
-2. [Instalación y Ejecución](#-instalación-y-ejecución)
-3. [Justificación](#-justificación)
-4. [Fundamentos Teóricos de los Algoritmos](#-fundamentos-teóricos-de-los-algoritmos)
-   - [Agente](#agente)
+2. [Instalación y Ejecución](#-2-instalación-y-ejecución)
+3. [Justificación](#-3-justificación)
+4. [Fundamentos Teóricos de los Algoritmos](#-4-fundamentos-teóricos-de-los-algoritmos)
+   - [Agente](#-agente)
    - [Árbol de Búsqueda](#árbol-de-búsqueda)
    - [Búsqueda no Informada](#búsqueda-no-informada)
      - [Depth First Search](#depth-first-search) 
