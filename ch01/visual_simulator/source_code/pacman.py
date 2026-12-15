@@ -30,25 +30,7 @@ class Pacman(object):
     def setPosition(self):
         self.position = self.node.position.copy()
 
-    # def update(self, dt):	
-    #     self.position += self.directions[self.direction]*self.speed*dt
-    #     direction = self.getValidKey()
-    #     if self.overshotTarget():
-    #         self.node = self.target
-    #         if self.node.neighbors[PORTAL] is not None:
-    #             self.node = self.node.neighbors[PORTAL]
-    #         self.target = self.getNewTarget(direction)
-    #         if self.target is not self.node:
-    #             self.direction = direction
-    #         else:
-    #             self.target = self.getNewTarget(self.direction)
-    #         if self.target is self.node:
-    #             self.direction = STOP
-    #         self.setPosition()
-    #     else: 
-    #         if self.oppositeDirection(direction):
-    #             self.reverseDirection()
-        
+
     
     # Agrega esto en la inicialización o como métodos nuevos en Pacman
     def setPath(self, path):

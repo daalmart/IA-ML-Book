@@ -28,3 +28,13 @@ NCOLS_CM = 58
 SCREENWIDTH_CM = NCOLS_CM*TILEWIDTH
 SCREENHEIGHT_CM = NROWS_CM*TILEHEIGHT
 SCREENSIZE_CM = (SCREENWIDTH_CM, SCREENHEIGHT_CM)
+
+URLS_GITHUB = {
+    "DFS": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#431-depth-first-search-dfs",
+    "BFS": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#432-breadth-first-search-bfs",
+    "UCS": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#433-uniform-cost-search-ucs",
+    "GBFS-EU": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#441-greedy-best-first-search-gbfs",
+    "GBFS-MH": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#441-greedy-best-first-search-gbfs",
+    "A*-EU": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#442-a",
+    "A*-MH": "https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md#442-a"
+}
