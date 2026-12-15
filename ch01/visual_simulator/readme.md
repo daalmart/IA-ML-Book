@@ -9,17 +9,17 @@
 2. [Instalación y Ejecución](#-2-instalación-y-ejecución)
 3. [Justificación](#-3-justificación)
 4. [Fundamentos Teóricos de los Algoritmos](#-4-fundamentos-teóricos-de-los-algoritmos)
-   - [Agente](#41-agente)
-   - [Árbol de Búsqueda](#42-árbol-de-búsqueda)
-   - [Búsqueda no Informada](#43-búsqueda-no-informada)
-     - [Depth First Search](#431-depth-first-search) 
-     - [Breadth First Search](#432-breadth-first-search)
-     - [Uniform Cost Search](#434-uniform-cost-search)
-   - [Búsqueda Informada](#44-búsqueda-informada)
-     - [Greedy Best First Search](#441-greedy-best-first-search)
-     - [A*](#442-a)
+   4.1. [Agente](#41-agente)
+   4.2. [Árbol de Búsqueda](#42-árbol-de-búsqueda)
+   4.3. [Búsqueda no Informada](#43-búsqueda-no-informada)
+     4.3.1. [Depth First Search](#431-depth-first-search) 
+     4.3.2. [Breadth First Search](#432-breadth-first-search)
+     4.3.3. [Uniform Cost Search](#433-uniform-cost-search)
+   4.4. [Búsqueda Informada](#44-búsqueda-informada)
+     4.4.1. [Greedy Best First Search](#441-greedy-best-first-search)
+     4.4.2. [A*](#442-a)
 5. [Guía de Laboratorio: Experimentos Sugeridos](#-5-guía-de-laboratorio-experimentos-sugeridos)
-6. [Referencias](#-referencias)
+   [Referencias](#-referencias)
 
 ---
 ## ✨ 1. Manual de Usuario
@@ -114,7 +114,6 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 </p>
 
 ---
-
 ## 🚀 2. Instalación y Ejecución
 
 ### 2.1. Requisitos previos
@@ -127,7 +126,6 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    cd tu-repositorio
 
 ---
-
 ## 🔎 3. Justificación
 Los algoritmos de búsqueda son uno de los pilares de la inteligencia artificial y constituyen uno de los elementos con mayor aplicación en sistemas de navegación (Google Maps y Waze), sistemas de logística de transporte [1][2], robótica y vehículos autónomos [3],[4], enrutamiento de paquetes en redes de telecomunicaciones[5], entre otras. El aprendizaje de estos algoritmos se ha enfocado convencionalmente a la comprensión de la estructura de las pilas y colas que se emplean en cada caso, así como también en la representación algorítmica de cada uno de ellos [6]. Convencionalmente, el estudio de sus principales características tales como el espacio de estados, el set de acciones, los costos y las heurísticas, se representa a través de grafos o árboles de búsqueda, dificultando la comprensión de la teoría de cada algoritmo, especialmente en estudiantes con poca formación en informática. Adicionalmente, los mecanismos que se usan para mejorar el entendimiento de estos conceptos se basan en ambientes estáticos, en los que los costos de las acciones o los estados iniciales son siempre los mismos, disminuyendo enormemente la capacidad de identificar variaciones en los tiempos de ejecución, variaciones de rutas óptimas y el comportamiento bajo heurísticas admisibles, no admisibles, consistentes y no consistentes. En ese sentido, este simulador busca mejorar la comprensión de cada concepto, permitiendo que, desde un entorno gráfico e interactivo, el usuario pueda abstraer elementos tales como el de agente por medio de un vehículo autónomo, el concepto de espacio de estados representado por ubicaciones en un espacio en 2D, el set de acciones por medio de las posibilidades de movimiento en cada ubicación y el de ambiente, representado por múltiples laberintos con abismos, ríos de lava y puentes que generan cambios en los costos de las acciones. Además, el usuario tiene la posibilidad de cambiar el estado inicial del agente, generando un ambiente diferente bajo el cual las condiciones de búsqueda del estado meta varían, permitiéndo que se hagan comparaciones de desempeño en términos de nodos visitados, tiempos de ejecución y rutas hacia la meta. También es posible cambiar los valores de costo entre acciones, con lo cual el usuario podrá identificar como actúan los algoritmos basados en costos en la selección de rutas óptimas, aspecto que, sumado a la capacidad de elegir entre heurísticas Euclideana y Manhattan, permite que se generen soluciones óptimas y sub-óptimas en casos como el algoritmo A*.  
 
@@ -135,7 +133,6 @@ Los algoritmos de búsqueda son uno de los pilares de la inteligencia artificial
 ## 🧠 4. Fundamentos Teóricos de los Algoritmos
 Los algoritmos de búsqueda son pilares fundamentales de la inteligencia artificial y han sido ampliamente utilizados para resolver problemas en los que a partir de un estado inicial se requiere llegar a un estado meta. Dentro de las aplicaciones de estos algoritmos se pueden encontrar soluciones para planificación de rutas y navegación geográfica (Google Maps), navegación en vehículos autónomos, pathfinding en video juegos, optimización de rutas en cadenas de suministro y enrutamiento de paquetes en redes de comunicaciones, entre muchas otras más. A continuación se describen los principales conceptos relacionados con los algoritmos de búsqueda informada y no informada, con el fin de dar soporte al simulador desarrollado. Para obtener información más detallada, se puede dirigir al libro del curso de introducción a la inteligencia artificial, disponible en: <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/ch01.pdf">Capítulo 1.</a>
 
----
 ### 4.1. Agente
 Un agente representa a una entidad con capacidad computacional que advierte los cambios en el ambiente mediante sensores y actúa de acuerdo con el conjunto de acciones disponible, hasta alcanzar el objetivo. Un agente puede representar a múltiples entidades dentro del contexto de la inteligencia artificial. Puede ser un vehículo autónomo, el cual puede decidir sobre sus acciones dependiendo de las variaciones del tráfico; un generador fotovoltaico o eólico que toma decisiones de acuerdo a los niveles de energía disponible en las baterías, la radiación solar o intensidad de los vientos y la demanda de energía; un vehículo aéreo no tripulado usado para agricultura de precisión en riego o fumigación de cultivos que decide sobre los niveles de agua o pesticida que debe aplicar dependiendo de la resequedad de la planta o nivel de plaga, respectivamente; un dron usado para actividades de búsqueda y rescate que identifica posibles víctimas a través de objetos tales como ropa, zapatos u otros elementos que sugieren la presencia de personas; un software de asistencia personal que agenda citas o automatiza actividades recurrentes.
 Un agente opera dentro de un ambiente, y que ese ambiente posee múltiples estados que conforman lo que conocemos como espacio de estados. Dentro de cada estado, el agente puede tomar decisiones, es decir, ejecutar acciones que pertenecen al set de acciones. Esto se ilustra mejor en la Figura 1.
@@ -155,7 +152,6 @@ $$h_{\text{manhattan}}(n) = |x_1 - x_2| + |y_1 - y_2|,$$
 
 donde $x_i$, $y_i$ representan las posiciones en el plano 2D para el agente mostrado en la Figura 1.
 
----
 ### 4.2 Árbol de Búsqueda
 Un árbol de búsqueda es un mecanismo gráfico que permite representar al espacio de estados mediante nodos (círculos) y las transiciones entre estos (enlaces entre nodos) que se producen por las acciones. En algunos casos, los enlaces entre nodos pueden incluir valores que reflejan los costos o recompensas por pasar de un estado a otro. En la Figura 2a, se muestra un ambiente en el que un agente tiene tres posibles rutas que parten de un estado inicial descrito por el círculo número uno. Cada círculo representa un estado del espacio de estados y puede interpretarse como una ubicación en un plano 2D con coordenadas (x,y). El agente puede moverse hacia los estados ejecutando las acciones representadas por las flechas. Es decir, tiene el siguiente set de acciones {adelante, atrás, izquierda y derecha}, pero algunas de estas no están disponibles en ciertos estados. La Figura 2b muestra la representación de este escenario a través de un árbol de búsqueda con un estado inicial o raíz dado por el círculo 1, un estado final o meta dado por el círculo 5, estados intermedios y acciones, las cuales son representadas como enlaces que conectan a los nodos para indicar las transiciones posibles entre estos. Algunos estados pueden aparecer más de una vez cuando hay varias transiciones que conducen a ellos, tal como ocurre con el estado meta y el estado 8. Es importante resaltar que generalmente en un árbol de búsqueda los enlaces no se simbolizan como flechas, lo cual indica que hay bi-direccionalidad entre estados. Esto significa que, dependiendo del problema, devolvernos de un estado X a un estado Y pueda requerir una acción no necesariamente contraria a la que produjo la transición entre Y y X.
 
@@ -177,11 +173,10 @@ Un árbol de búsqueda es un mecanismo gráfico que permite representar al espac
   <p><em>Figura 2: Ejemplo de ambiente para un agente o vehículo autónomo (a), y su representación como un árbol de búsqueda (b).</em></p>
 </div>
 
----
 ## 4.3. Búsqueda no Informada
 La búsqueda no informada es aquella en la que el agente no tiene ninguna noción sobre el costo o la distancia para llegar a la meta; en otras palabras, carece de toda heurística que le proporcione alguna idea de hacia dónde dirigirse. Sin embargo, conoce el estado inicial, el conjunto de acciones aplicables en cada estado, los costos de cada acción y el estado meta. Los algoritmos de búsqueda no informada implementados en nuestro simulador son Depth First Search (DFS), Breadth First Search (BFS) y Uniform Cost Search (UCS). 
 
-### 4.3.1. Depth First Search
+### 4.3.1. Depth First Search (DFS)
 Es un algoritmo que hace una revisión de nodos hacia lo profundo de las ramas del árbol de búsqueda. Utiliza como mecanismo una pila tipo LIFO, en la cual inserta los nodos que se evalúan para identificar si son o no el nodo meta. Adicionalmente, cada nodo que ingresa a la pila  se marca como visitado para evitar ciclos infinitos. Cuando el nodo evaluado no es el nodo meta, se insertan en la pila sus nodos hijos y se repite el proceso hasta llegar a la solución. Si un nodo no tiene hijos, y además no es el nodo meta, el algoritmo genera un proceso de retroceso (backtracking) para seguir la búsqueda en el siguiente nodo disponible. Para entender mejor este proceso, suponga el caso del árbol de decisión mostrado en la Figura 3. 
 
 <p align="center">
@@ -209,7 +204,7 @@ y las acciones que el agente debe ejecutar son {b,e,e’,b’,a,d,d’,c}. Los n
 
 La implementación computacional de DFS usada en nuestro simulador, está disponible en el siguiente enlace: <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/uninformed_search/dfs_bfs.ipynb">DFS.</a> En el enlace también encontrará ejemplos de uso para resolver problemas planteados como árboles de búsqueda.
 
-### 4.3.2. Breadth First Search
+### 4.3.2. Breadth First Search (BFS)
 A diferencia del DFS, el algoritmo BFS hace una búsqueda del nodo meta hacia lo ancho del árbol. Para lograr esto, BFS se vale de una cola tipo FIFO, en la cual, el primer nodo en entrar es el primero en salir. En otras palabras, el comportamiento implícito en el proceso de inserción y extracción de este tipo de cola, garantiza que el árbol sea explorado hacia lo ancho y no hacia lo profundo como ocurre con DFS y su pila tipo LIFO. Para describir con mayor detalle el proceso, vamos a utilizar nuevamente el árbol mostrado en la Figura 3. Los pasos que el algoritmo sigue son los siguientes:
 1. Se inserta el nodo inicial en la cola FIFO: [A].
 2. Se extrae A de la cola y se marca como nodo visitado. Ya que el nodo A no es la meta, insertamos sus hijos en la cola y se marcan como visitados. La cola ahora es [B, C].
@@ -223,7 +218,7 @@ A diferencia del DFS, el algoritmo BFS hace una búsqueda del nodo meta hacia lo
 
 y las acciones que el agente debe ejecutar son {a,a’,b,b’,a,c}. Los nodos que se muestran en gris y con línea punteada, son aquellos que ya se habían marcado como visitados y no ingresan a la cola FIFO por segunda vez, esto, tal como ya lo hemos dicho, con el fin de evitar bucles infinitos en el algoritmo. Es importante tener en cuenta que en BFS no hay proceso de backtracking debido a que el algoritmo no se devuelve hacia los nodos padre. Si comparamos el número de nodos visitados en DFS y BFS, nos damos cuenta que BFS solamente visitó 3 nodos antes de llegar a la meta; por el contrario, DFS visitó 5, lo que supone que DFS toma más tiempo de ejecución para el caso de nuestro ejemplo. En términos de acciones ejecutadas, se puede apreciar que en BFS se tuvieron 6, 2 menos que en DFS.
 
-### 4.3.3. Uniform Cost Search
+### 4.3.3. Uniform Cost Search (UCS)
 El algoritmo UCS, también conocido como búsqueda de costo uniforme, se basa en el mismo principio que el algoritmo de Dijkstra, propuesto por el matemático y científico
 de la computación neerlandés Edsger W. Dijkstra, para encontrar caminos de costo mínimo desde un nodo de origen, considerando costos de transición no negativos. UCS utiliza una cola de prioridad en la cual los nodos con menor costo acumulado, es decir, los nodos cuya suma de costos de acciones en dirección al nodo inicial sea mínima, son los primeros en ser extraídos. De esta manera, a partir del nodo inicial, el algoritmo va almacenando en la cola de prioridad los nodos junto con sus respectivos costos acumulados, y selecciona para expansión aquel cuyo costo acumulado sea menor. Este proceso continúa hasta que el nodo meta es seleccionado para su expansión, es decir, hasta que es extraído de la cola. Para ilustrar este proceso, considere el ejemplo de la Figura 4, el cual representa una situación que podría enfrentar un vehículo autónomo cuyo objetivo es llegar desde la cuidad de Bogotá, al Valle de Sibundoy, en Colombia, utilizando dos rutas diferentes: una a través del departamento del Huila pasando por la ciudad
 de Neiva y otra atravesando el departamento del Cauca, pasando por la ciudad de Popayán. Los pasos que el algoritmo ejecuta se muestran en la Tabla 1. Observe que la ruta que escogería el vehículo autónomo utilizando UCS es la que atraviesa el departamento del Cauca, dado que el costo acumulado de esta ruta es 29, mientras que la otra ruta acumula un costo de 30. Aunque este resultado puede parecer bastante obvio para un ser humano, es importante recordar que los algoritmos de inteligencia artificial, como los expuestos en este libro, constituyen herramientas que permiten dotar a los sistemas computacionales de mecanismos para analizar diferentes alternativas y seleccionar aquella que, de acuerdo con los criterios establecidos, resulte más conveniente.
@@ -263,7 +258,7 @@ La implementación computacional de UCS usada en nuestro simulador, está dispon
 En la búsqueda informada, el agente dispone de información adicional sobre el problema que puede utilizar para orientar la exploración hacia aquellos estados que parecen
 más prometedores. De esta manera, es posible reducir el número de estados explorados y, en determinadas condiciones, encontrar una solución con menor esfuerzo computacional. Los algoritmos de búsqueda informada implementados en nuestro simulador son Greedy Best First Search (GBFS) y A*, los cuales se soportan en valores de heurísticas y costos acumulados. 
 
-### 4.4.1. Greedy Best First Search
+### 4.4.1. Greedy Best First Search (GBFS)
 El algoritmo Greedy Best-First Search, orienta la exploración utilizando exclusivamente los valores proporcionados por la función heurística h(n), sin considerar el costo de las acciones. Para ello, emplea una cola de prioridad en la que los nodos se organizan de acuerdo con su valor heurístico, de tal manera que se selecciona para expansión, el nodo con el menor valor de h(n), bajo la interpretación de que este valor da un indicio del mejor camino hacia la meta. De esta manera, el algoritmo prioriza aquellos nodos que, de acuerdo con la información heurística disponible, parecen estar más cerca de conducir hacia la solución. En el caso expuesto en la Figura 5, desde el estado inicial, el orden de prioridad para exploración es 2,6 y 9, es decir, que el agente seguirá el camino en dirección hacia el nodo 2. Todos los pasos que seguirá el algoritmo GBFS para este ejemplo se muestran en la Tabla 2.
 
 <p align="center">
@@ -344,6 +339,7 @@ cir, la que va por A,C, G con costo de 6.
 
 La implementación computacional de A* usada en nuestro simulador, está disponible en el siguiente enlace: <a href="https://github.com/daalmart/IA-ML-Book/blob/main/ch01/informed_search/astar.ipynb">A*.</a> En el enlace también encontrará ejemplos de uso para resolver problemas planteados como árboles de búsqueda.
 
+---
 ## 📈 5. Guía de Laboratorio: Experimentos Sugeridos
 
 ### Ejercicio 1. Comparación DFS-BFS. 
