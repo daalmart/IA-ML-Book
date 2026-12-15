@@ -117,10 +117,10 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 ## 🚀 2. Instalación y Ejecución
 
 ### 2.1. Requisitos previos
-* Python 3.8 o superior.
+* Python 3.11 o superior.
 
 ### 2.2. Pasos
-1. Clona este repositorio:
+1. Clone este repositorio:
    ```bash
    git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
    cd tu-repositorio
