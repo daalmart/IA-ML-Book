@@ -122,8 +122,8 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 ### 2.2. Pasos
 1. Clone este repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
-   cd tu-repositorio
+   git clone [ch01/visual_simulator/source_code](ch01/visual_simulator/source_code)
+   cd su-repositorio
 
 ---
 ## 🔎 3. Justificación
