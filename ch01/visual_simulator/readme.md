@@ -120,8 +120,8 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 * Python 3.11 o superior.
 
 ### 2.2. Pasos
-## 2.2.1. Mediante descarga con Git
-   - ### Descargar únicamente el código del simulador (con Git)
+#### 2.2.1. Mediante descarga con Git
+   ##### Paso1: Descargar únicamente el código del simulador (con Git)
 
    Abra una terminal y ejecute estos comandos en orden para clonar **solo la subcarpeta del simulador** (sin descargar el resto del repositorio):
    
@@ -133,7 +133,7 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    cd ch01/visual_simulator/source_code
    ```
    
-   - ### Instalar dependencias y ejecutar
+   ##### Paso 2: Instalar dependencias y ejecutar
    
    Con la terminal ubicada dentro de `source_code`, instale las librerías necesarias e inicie el simulador:
    
