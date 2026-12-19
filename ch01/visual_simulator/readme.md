@@ -120,10 +120,29 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 * Python 3.11 o superior.
 
 ### 2.2. Pasos
-1. Clone este repositorio:
+## 2.2.1. Mediante descarga con Git
+   - ### Descargar únicamente el código del simulador (con Git)
+
+   Abra una terminal y ejecute estos comandos en orden para clonar **solo la subcarpeta del simulador** (sin descargar el resto del repositorio):
+   
    ```bash
-   git clone [ch01/visual_simulator/source_code](ch01/visual_simulator/source_code)
-   cd su-repositorio
+   git clone --filter=blob:none --no-checkout [https://github.com/daalmart/IA-ML-Book.git](https://github.com/daalmart/IA-ML-Book.git)
+   cd IA-ML-Book
+   git sparse-checkout set ch01/visual_simulator/source_code
+   git checkout main
+   cd ch01/visual_simulator/source_code
+   ```
+   
+   - ### Instalar dependencias y ejecutar
+   
+   Con la terminal ubicada dentro de `source_code`, instale las librerías necesarias e inicie el simulador:
+   
+   ```bash
+   pip install -r requirements.txt
+   python run.py
+   ```
+   
+## 2.2.2. Mediante descarga de archivo comprimido
 
 ---
 ## 🔎 3. Justificación
