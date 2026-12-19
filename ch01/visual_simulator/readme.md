@@ -124,7 +124,7 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 
    ##### Paso 1: Descargar el archivo [source.zip](https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/source_code/search_game.zip) y descomprimirlo.
    ##### Paso 2: 
-   ###### En Windows [Windows](https://shields.io): 
+   ###### En Windows: 
    - Ir a la ruta search_game/source_code/ y dar doble click en el archivo por lotes ``ejecutar.bat``. 
    ###### En linux: 
    - Ir a la ruta search_game/source_code/ y abrir un **Terminal**. 
