@@ -128,8 +128,8 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    - Ir a la ruta search_game/source_code/ y dar doble click en el archivo por lotes ``ejecutar.bat``. 
    ###### En linux: 
    - Ir a la ruta search_game/source_code/ y abrir un **Terminal**. 
-   - Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x iniciar_juego.sh``.
-   - En el ***Terminal** ejecutar el siguiente comando: ``./iniciar_juego.sh``.         
+   - Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x ejecutar.sh``.
+   - En el ***Terminal** ejecutar el siguiente comando: ``./ejecutar.sh``.         
 
 #### 2.2.2. Mediante descarga con Git
    ##### Paso1: Descargar únicamente el código del simulador (con Git)
