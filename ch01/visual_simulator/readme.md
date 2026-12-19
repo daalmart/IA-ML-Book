@@ -126,9 +126,9 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    ##### Paso 2: 
    ###### En Windows ![Windows](https://shields.io): Ir a la ruta search_game/source_code/ y dar doble click en el archivo por lotes ``ejecutar.bat``. 
    ###### En linux: 
-            -- Ir a la ruta search_game/source_code/ y abrit un **Terminal**. 
-            -- Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x iniciar_juego.sh``.
-            -- En el ***Terminal* ejecutar el siguiente comando: ``./iniciar_juego.sh``.
+   - Ir a la ruta search_game/source_code/ y abrit un **Terminal**. 
+   - Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x iniciar_juego.sh``.
+   - En el ***Terminal* ejecutar el siguiente comando: ``./iniciar_juego.sh``.
          
 
 #### 2.2.2. Mediante descarga con Git
