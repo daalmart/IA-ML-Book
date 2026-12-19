@@ -146,9 +146,11 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    
    ##### Paso 2: Instalar dependencias y ejecutar
    
-   Con la terminal ubicada dentro de `source_code`, instale las librerías necesarias e inicie el simulador:
+   Con la terminal ubicada dentro de `source_code`, cree un ambiente, instale las librerías necesarias e inicie el simulador:
    
    ```bash
+   python -m venv venv
+   call venv\Scripts\activate
    pip install -r requirements.txt
    python run.py
    ```
