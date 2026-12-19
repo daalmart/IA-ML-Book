@@ -120,10 +120,10 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 * Python 3.11 o superior.
 
 ### 2.2. Pasos
-### 2.2.2. Mediante descarga de archivo comprimido
+#### 2.2.2. Mediante descarga de archivo comprimido
 
-#### Paso 1: Descargar el archivo [source.zip]() y descomprimirlo.
-#### Paso 2: Ir a la ruta search_game/source_code y dar doble click en el archivo por lotes ejecutar.bat.
+   ##### Paso 1: Descargar el archivo [source.zip](https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/source_code/search_game.zip) y descomprimirlo.
+   ##### Paso 2: Ir a la ruta search_game/source_code y dar doble click en el archivo por lotes ``ejecutar.bat``. 
 
 #### 2.2.2. Mediante descarga con Git
    ##### Paso1: Descargar únicamente el código del simulador (con Git)
