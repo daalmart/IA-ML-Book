@@ -120,7 +120,12 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 * Python 3.11 o superior.
 
 ### 2.2. Pasos
-#### 2.2.1. Mediante descarga con Git
+### 2.2.2. Mediante descarga de archivo comprimido
+
+#### Paso 1: Descargar el archivo [source.zip]() y descomprimirlo.
+#### Paso 2: Ir a la ruta search_game/source_code y dar doble click en el archivo por lotes ejecutar.bat.
+
+#### 2.2.2. Mediante descarga con Git
    ##### Paso1: Descargar únicamente el código del simulador (con Git)
 
    Abra una terminal y ejecute estos comandos en orden para clonar **solo la subcarpeta del simulador** (sin descargar el resto del repositorio):
@@ -142,7 +147,6 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    python run.py
    ```
    
-## 2.2.2. Mediante descarga de archivo comprimido
 
 ---
 ## 🔎 3. Justificación
