@@ -1,3 +1,5 @@
+# Introducción a la Inteligencia Artificial: Matemática, Algoritmos y Programación.
+
 En este repositorio encontrará todo el material de soporte del libro **Introducción a la Inteligencia Artificial: Matemática, Algoritmos y Programación**, escrito por David Martínez Vásquez, Ph.D.
 El Material de cada capítulo está disponible en su respectiva carpeta, en donde encontrará la implementación de cada algoritmo en lenguaje Python, así como ejemplos y más información relacionada con concpetos básicos que profundizan aún más el contenido del libro.
 También encontrará un simulador para algoritmos de búsqueda que permite, a través de un entorno interactivo, afianzar conceptos tales como heurística, agente, costos, rutas óptimas, entre otros. Este simulador está disponible aquí: [R4-Finder](https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md).
