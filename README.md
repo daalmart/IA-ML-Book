@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/ch01/resources/figures/robot2-removebg.png" width="200" alt="Robot" />
+  <img src="/ch01/resources/figures/robot2-removebg.png" width="250" alt="Robot" />
 </p>
 
 # Introducción a la Inteligencia Artificial: Matemática, Algoritmos y Programación.
