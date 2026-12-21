@@ -1,4 +1,5 @@
-# <img src="/ch01/resources/figures/robot2-removebg.png" width="200" alt="Robot" /> Introducción a la Inteligencia Artificial: Matemática, Algoritmos y Programación.
+<img src="/ch01/resources/figures/robot2-removebg.png" width="200" alt="Robot" /> 
+# Introducción a la Inteligencia Artificial: Matemática, Algoritmos y Programación.
 
 ## Introducción
 
