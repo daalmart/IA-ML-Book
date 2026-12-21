@@ -8,7 +8,7 @@ También encontrará un simulador para algoritmos de búsqueda que permite, a tr
 
 ## 📑 Contenidos
 1. [Capítulo 1: Algoritmos de Búsqueda](https://github.com/daalmart/IA-ML-Book/tree/main/ch01)
-2. [Capítulo2: Juegos]
-3. [Capítulo 3: Procesos de Decisión de Markov]
-4. [Capítulo4: Aprendizaje por Refuerzo]
+2. [Capítulo2: Juegos](https://github.com/daalmart/IA-ML-Book/tree/main/ch02)
+3. [Capítulo 3: Procesos de Decisión de Markov](https://github.com/daalmart/IA-ML-Book/tree/main/ch03)
+4. [Capítulo4: Aprendizaje por Refuerzo](https://github.com/daalmart/IA-ML-Book/tree/main/ch04)
 
