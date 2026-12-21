@@ -7,4 +7,4 @@ El Material de cada capítulo está disponible en su respectiva carpeta, en dond
 También encontrará un simulador para algoritmos de búsqueda que permite, a través de un entorno interactivo, afianzar conceptos tales como heurística, agente, costos, rutas óptimas, entre otros. Este simulador está disponible aquí: [R4-Finder](https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/readme.md).
 
 ## 📑 Contenidos
-1. [Capítulo 1: Búsqueda no Informada y Búsqueda Informada]()
+1. [Capítulo 1: Búsqueda no Informada y Búsqueda Informada](https://github.com/daalmart/IA-ML-Book/tree/main/ch01)
