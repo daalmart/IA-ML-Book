@@ -120,18 +120,14 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 * Python 3.11 o superior.
 
 ### 2.2. Pasos
-#### 2.2.2. Mediante descarga de archivo comprimido
-
-   ##### Paso 1: Descargar el archivo [source.zip](https://github.com/daalmart/IA-ML-Book/blob/main/ch01/visual_simulator/source_code/search_game.zip) y descomprimirlo.
-   ##### Paso 2: 
-   ###### En Windows: 
-   - Ir a la ruta search_game/source_code/ y dar doble click en el archivo por lotes ``ejecutar.bat``. 
-   ###### En linux: 
+#### 2.2.1. Windows: 
+   - Descargue aquí 👉 [R4-Finder-Windows.zip](https://github.com/daalmart/IA-ML-Book/releases/download/v1.0.0/R4-Finder-Windows.zip) el archivo de instalación. Descomprímalo y ejecute el archivo **R4-Finder.exe**.
+#### 2.2.2. En linux: 
    - Ir a la ruta search_game/source_code/ y abrir un **Terminal**. 
    - Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x ejecutar.sh``.
    - En el **Terminal** ejecutar el siguiente comando: ``./ejecutar.sh``.         
 
-#### 2.2.2. Mediante descarga con Git
+#### 2.2.3. Mediante descarga con Git
    ##### Paso1: Descargar únicamente el código del simulador (con Git)
 
    Abra una terminal y ejecute estos comandos en orden para clonar **solo la subcarpeta del simulador** (sin descargar el resto del repositorio):
