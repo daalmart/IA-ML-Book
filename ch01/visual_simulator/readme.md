@@ -123,9 +123,10 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 #### 2.2.1. Windows: 
    - Descargue aquí 👉 [R4-Finder-Windows.zip](https://github.com/daalmart/IA-ML-Book/releases/download/v1.0.0/R4-Finder-Windows.zip). Descomprímalo y ejecute el archivo **R4-Finder.exe**.
 #### 2.2.2. En linux: 
-   - Ir a la ruta search_game/source_code/ y abrir un **Terminal**. 
-   - Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x ejecutar.sh``.
-   - En el **Terminal** ejecutar el siguiente comando: ``./ejecutar.sh``.         
+   - Descargue el código fuente aquí [R4-Finder-Source-Code.zip](https://github.com/daalmart/IA-ML-Book/releases/download/src-v1.0.0/source_code.zip).
+   - Descomprímalo y dentro de la carpeta **source_code** abra un **Terminal**. 
+   - Dé permisos de ejecución al archivo ``ejecutar.sh`` mediante el siguiente comando: ``chmod +x ejecutar.sh``.
+   - Ejecutar el siguiente comando: ``./ejecutar.sh``.         
 
 #### 2.2.3. Mediante descarga con Git
    ##### Paso1: Descargar únicamente el código del simulador (con Git)
@@ -145,10 +146,21 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
    Con la terminal ubicada dentro de `source_code`, cree un ambiente, instale las librerías necesarias e inicie el simulador:
    
    ```bash
-   python -m venv venv
-   call venv\Scripts\activate
-   pip install -r requirements.txt
-   python run.py
+   echo "Creando entorno virtual..."
+   python3 -m venv venv
+   
+   echo "Activando entorno virtual..."
+   source venv/bin/activate
+   
+   echo "Instalando dependencias..."
+   python -m pip install --upgrade pip
+   pip install pygame-ce numpy pyinstaller
+   pip install pygame-menu --no-deps
+   pip install pyperclip typing-extensions
+   
+   
+   echo "Iniciando el simulador..."
+   python3 run.py
    ```
    
 
