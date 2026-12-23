@@ -123,7 +123,7 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 #### 2.2.1. Windows: 
    - Descargue aquí 👉 [R4-Finder-Windows.zip](https://github.com/daalmart/IA-ML-Book/releases/download/v1.0.0/R4-Finder-Windows.zip). Descomprímalo y ejecute el archivo **R4-Finder.exe**.
 #### 2.2.2. En linux: 
-   - Descargue el código fuente aquí [R4-Finder-Source-Code.zip](https://github.com/daalmart/IA-ML-Book/releases/download/src-v1.0.0/source_code.zip).
+   - Descargue el código fuente aquí 👉 [R4-Finder-Source-Code.zip](https://github.com/daalmart/IA-ML-Book/releases/download/src-v1.0.0/source_code.zip).
    - Descomprímalo y dentro de la carpeta **source_code** abra un **Terminal**. 
    - Dé permisos de ejecución al archivo ``ejecutar.sh`` mediante el siguiente comando: ``chmod +x ejecutar.sh``.
    - Ejecutar el siguiente comando: ``./ejecutar.sh``.         
