@@ -25,10 +25,10 @@ jobs:
       - name: Compilar con PyInstaller
         working-directory: ch01/visual_simulator/source_code
         run: |
-          pyinstaller --noconfirm --onedir --windowed --name "R4-Path-Simulador" run.py
+          pyinstaller --noconfirm --onedir --windowed --name "R4-Finder" run.py
 
       - name: Subir ejecutable
         uses: actions/upload-artifact@v4
         with:
-          name: R4-Path-Simulador-Windows
-          path: ch01/visual_simulator/source_code/dist/R4-Path-Simulador
+          name: R4-Finder-Windows
+          path: ch01/visual_simulator/source_code/dist/R4-Finder
