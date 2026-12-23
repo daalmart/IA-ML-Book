@@ -121,7 +121,7 @@ Para los algoritmos basados en heurísticas, tales como GBFS y A*, la interfaz m
 
 ### 2.2. Pasos
 #### 2.2.1. Windows: 
-   - Descargue aquí 👉 [R4-Finder-Windows.zip](https://github.com/daalmart/IA-ML-Book/releases/download/v1.0.0/R4-Finder-Windows.zip) el archivo de instalación. Descomprímalo y ejecute el archivo **R4-Finder.exe**.
+   - Descargue aquí 👉 [R4-Finder-Windows.zip](https://github.com/daalmart/IA-ML-Book/releases/download/v1.0.0/R4-Finder-Windows.zip). Descomprímalo y ejecute el archivo **R4-Finder.exe**.
 #### 2.2.2. En linux: 
    - Ir a la ruta search_game/source_code/ y abrir un **Terminal**. 
    - Dar permisos de ejecución al archivo .sh mediante el siguiente comando: ``chmod +x ejecutar.sh``.
